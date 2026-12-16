@@ -1,7 +1,7 @@
-Consola de la Matriz 1.0.0.6
+Consola de la Matriz 1.0.0.7
 
-· Precios: nuevo campo "Costo nuevo" arriba, junto a "Precio nuevo".
-· Al agregar productos al lote se actualizan precio y costo juntos.
-· Costo nuevo = 0 significa "no cambiar el costo".
-· Encabezados del lote más claros: Actual · Costo · Precio nuevo · Costo nuevo.
-· La versión de la consola se lee sola del ejec
+· Precios: campo "Costo nuevo" arriba, junto a "Precio nuevo".
+· Precios: ya se pueden PROGRAMAR los cambios: elige fecha y hora de publicación y presiona "Programar".
+· En "Lotes programados..." puedes ver o cancelar los cambios de precio programados.
+· El cambio programado se envía a esa hora (la consola debe estar abierta; si estaba cerrada, se envía al abrirla).
+· Si marcas "Actualizar también mi catálogo local", se actualiza al enviarse el cambio programado.
