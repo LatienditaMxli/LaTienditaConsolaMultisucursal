@@ -1,1 +1,7 @@
-latiendita consola multiplataforma
+Consola de la Matriz 1.0.0.6
+
+· Precios: nuevo campo "Costo nuevo" arriba, junto a "Precio nuevo".
+· Al agregar productos al lote se actualizan precio y costo juntos.
+· Costo nuevo = 0 significa "no cambiar el costo".
+· Encabezados del lote más claros: Actual · Costo · Precio nuevo · Costo nuevo.
+· La versión de la consola se lee sola del ejec
